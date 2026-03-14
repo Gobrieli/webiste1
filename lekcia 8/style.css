@@ -1,0 +1,30 @@
+.button{
+    background-color:blue ;
+    width: 100px;
+    position: relative;    
+    padding: 50px;
+    color: white;
+    border-radius: 15px;
+}
+span{
+    background-color: red;
+    color: white;
+}
+.notifications1{
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: 15px;
+}
+.notifications2{
+    position: absolute;
+    top: 0;
+    border-radius: 15px;
+}
+.notifications3{
+    position: absolute;
+    top: 0;
+    right: 0;
+    border-radius: 15px;
+ 
+}
